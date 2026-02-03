@@ -1,0 +1,304 @@
+/* PRICING PAGE STYLES */
+
+/* PRICING HERO SECTION */
+
+.pricing-hero {
+    background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-blue) 100%);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.05) 50%, transparent 70%);
+}
+
+.pricing-hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.pricing-hero-title {
+    color: var(--white);
+    font-size: 48px;
+    font-weight: 700;
+}
+
+
+/* PRICING PLANS SECTION */
+
+.pricing-section {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.pricing-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pricing-header .section-description {
+    color: var(--gray-text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.pricing-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+.pricing-card {
+    background-color: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-card-featured {
+    border: 2px solid var(--primary-blue);
+    transform: scale(1.05);
+    box-shadow: 0 20px 50px rgba(78, 107, 175, 0.2);
+}
+
+.pricing-card-featured:hover {
+    transform: scale(1.05) translateY(-5px);
+}
+
+.featured-badge {
+    position: absolute;
+    top: -1px;
+    right: 20px;
+    background-color: var(--accent-green);
+    color: var(--white);
+    padding: 8px 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 0 0 8px 8px;
+}
+
+.pricing-card-header {
+    padding: 35px 30px 25px;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.plan-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 15px;
+}
+
+.plan-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 2px;
+    margin-bottom: 10px;
+}
+
+.currency {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--primary-navy);
+}
+
+.amount {
+    font-size: 56px;
+    font-weight: 700;
+    color: var(--primary-navy);
+    line-height: 1;
+}
+
+.period {
+    font-size: 14px;
+    color: var(--gray-text);
+}
+
+.plan-description {
+    font-size: 13px;
+    color: var(--gray-text);
+}
+
+.pricing-card-body {
+    padding: 30px;
+}
+
+.plan-features {
+    margin-bottom: 30px;
+}
+
+.plan-features li {
+    padding: 10px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.plan-features li:last-child {
+    border-bottom: none;
+}
+
+.feature-included {
+    color: var(--dark-text);
+}
+
+.feature-excluded {
+    color: #ccc;
+}
+
+.btn-plan {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 15px 25px;
+    background-color: transparent;
+    color: var(--primary-navy);
+    border: 2px solid var(--primary-navy);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-plan:hover {
+    background-color: var(--primary-navy);
+    color: var(--white);
+}
+
+.btn-plan-featured {
+    background-color: var(--accent-green);
+    color: var(--white);
+    border-color: var(--accent-green);
+}
+
+.btn-plan-featured:hover {
+    background-color: #3d6a4a;
+    border-color: #3d6a4a;
+}
+
+
+/* TESTIMONIALS SECTION */
+
+.pricing-testimonials-section {
+    padding: 80px 0;
+    background-color: var(--light-bg);
+}
+
+.pricing-testimonials-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.pricing-testimonials-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pricing-testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.pricing-testimonial-card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+}
+
+.testimonial-quote {
+    font-size: 14px;
+    color: var(--gray-text);
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.testimonial-author-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.author-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.author-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.author-role {
+    font-size: 12px;
+    color: var(--gray-text);
+}
+
+
+/* RESPONSIVE STYLES */
+
+@media (max-width: 992px) {
+    .pricing-cards {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .pricing-card-featured {
+        transform: none;
+    }
+
+    .pricing-card-featured:hover {
+        transform: translateY(-5px);
+    }
+
+    .pricing-testimonial-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-hero-title {
+        font-size: 36px;
+    }
+}

@@ -1,0 +1,132 @@
+/* COURSE DETAIL PAGE STYLES */
+
+/* COURSE DETAIL HERO OVERRIDES */
+
+.course-detail-hero {
+    background: linear-gradient(rgba(45, 58, 95, 0.9), rgba(78, 107, 175, 0.9)),
+        url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200');
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* COURSE DESCRIPTION OVERRIDES */
+
+.course-description-section {
+    padding: 60px 0;
+}
+
+.course-main-content {
+    padding-right: 20px;
+}
+
+.content-heading {
+    font-size: 22px;
+    border-bottom-width: 2px;
+}
+
+
+/* KEY POINTS LIST */
+
+.key-points-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.key-points-list li {
+    font-size: 14px;
+    color: var(--gray-text);
+    padding: 12px 15px;
+    background-color: var(--light-bg);
+    border-radius: 8px;
+    border: none;
+}
+
+
+/* INSTRUCTOR CARD OVERRIDES */
+
+.instructor-card {
+    margin-bottom: 20px;
+}
+
+.instructor-avatar {
+    width: 55px;
+    height: 55px;
+}
+
+
+/* COURSE INCLUDES LIST */
+
+.course-includes-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.course-includes-list li:last-child {
+    border-bottom: none;
+}
+
+
+/* ENROLL BUTTON */
+
+.enroll-btn {
+    margin-top: 15px;
+}
+
+
+/* COURSE FEATURES CARD */
+
+.course-features-card {
+    margin-top: 0;
+}
+
+.course-features-list li {
+    padding: 10px 0;
+}
+
+
+/* FAQ SECTION OVERRIDES */
+
+.faq-section {
+    padding: 60px 0;
+}
+
+.faq-accordion {
+    margin-top: 25px;
+}
+
+.faq-question {
+    padding: 18px 20px;
+}
+
+
+/* RESPONSIVE STYLES */
+
+@media (max-width: 992px) {
+    .course-description-container {
+        flex-direction: column;
+    }
+
+    .course-main-content {
+        padding-right: 0;
+    }
+
+    .course-sidebar {
+        width: 100%;
+    }
+
+    .faq-container {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .course-detail-title {
+        font-size: 28px;
+    }
+
+    .key-points-list {
+        grid-template-columns: 1fr;
+    }
+}

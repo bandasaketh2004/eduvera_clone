@@ -1,0 +1,78 @@
+/* 404 PAGE STYLES */
+
+/* ERROR SECTION */
+
+.error-section {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--light-bg);
+    padding: 80px 20px;
+}
+
+.error-container {
+    text-align: center;
+    max-width: 600px;
+}
+
+.error-code {
+    font-size: 180px;
+    font-weight: 700;
+    color: var(--primary-navy);
+    line-height: 1;
+    margin-bottom: 20px;
+    text-shadow: 4px 4px 0 rgba(78, 107, 175, 0.3);
+}
+
+.error-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+}
+
+.error-message {
+    font-size: 16px;
+    color: var(--gray-text);
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.error-section .btn-primary {
+    display: inline-block;
+}
+
+
+/* FOOTER OVERRIDES */
+
+.main-footer {
+    margin-top: 0;
+}
+
+
+/* RESPONSIVE STYLES */
+
+@media (max-width: 768px) {
+    .error-code {
+        font-size: 120px;
+    }
+
+    .error-title {
+        font-size: 24px;
+    }
+
+    .error-message {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .error-code {
+        font-size: 100px;
+    }
+
+    .error-title {
+        font-size: 20px;
+    }
+}

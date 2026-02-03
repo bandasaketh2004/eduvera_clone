@@ -1,0 +1,262 @@
+/* TEACHER PAGE STYLES */
+
+/* TEACHER HERO SECTION */
+
+.teacher-hero {
+    background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-blue) 100%);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.teacher-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.05) 50%, transparent 70%);
+}
+
+.teacher-hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.teacher-hero-title {
+    color: var(--white);
+    font-size: 48px;
+    font-weight: 700;
+}
+
+
+/* INSTRUCTORS SECTION */
+
+.instructors-section {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.instructors-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.instructors-header {
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.instructors-header .section-subtitle {
+    color: var(--gray-text);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.instructors-header .section-description {
+    color: var(--gray-text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* TEACHER CARDS GRID */
+
+.teacher-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.teacher-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.teacher-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.teacher-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.teacher-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.teacher-card:hover .teacher-image img {
+    transform: scale(1.05);
+}
+
+.teacher-info {
+    padding: 20px 15px;
+}
+
+.teacher-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 5px;
+}
+
+.teacher-role {
+    font-size: 13px;
+    color: var(--gray-text);
+    margin-bottom: 15px;
+}
+
+.teacher-social {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.teacher-social-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--primary-navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 12px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.teacher-social-icon:hover {
+    background-color: var(--primary-blue);
+}
+
+
+/* EMPOWERING MINDS SECTION */
+
+.teacher-empowering-section {
+    padding: 80px 0;
+    background-color: var(--primary-navy);
+}
+
+.teacher-empowering-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.empowering-image {
+    flex: 0 0 350px;
+}
+
+.empowering-image img {
+    width: 100%;
+    border-radius: 15px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.teacher-empowering-section .empowering-content {
+    flex: 1;
+}
+
+.teacher-empowering-section .section-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.teacher-empowering-section .section-title {
+    color: var(--white);
+}
+
+.teacher-empowering-section .section-description {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 30px;
+}
+
+.vision-mission-boxes {
+    display: flex;
+    gap: 20px;
+}
+
+.vm-box {
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.vision-box {
+    background-color: var(--white);
+    color: var(--dark-text);
+}
+
+.mission-box {
+    background-color: var(--primary-blue);
+    color: var(--white);
+}
+
+.vm-box h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.vm-box p {
+    font-size: 13px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+
+/* RESPONSIVE STYLES */
+
+@media (max-width: 992px) {
+    .teacher-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .teacher-empowering-container {
+        flex-direction: column;
+    }
+
+    .empowering-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .vision-mission-boxes {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .teacher-hero-title {
+        font-size: 36px;
+    }
+
+    .teacher-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .teacher-image {
+        height: 300px;
+    }
+}
